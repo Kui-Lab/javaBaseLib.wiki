@@ -1,3 +1,5 @@
+# 夔堂的Java基础库。
+# The base Java lib by kuilab.
 ##[Jar下载地址](http:f.kuilab.com/KuilabBase_JDK7.jar)
 
 ##内容：
