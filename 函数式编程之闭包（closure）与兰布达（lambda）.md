@@ -1,4 +1,4 @@
-[[前一篇：将对象组装到Method中的实现原理|将对象组装到Method中的实现原理]]
+[[上一篇：将对象组装到Method中的实现原理|将对象组装到Method中的实现原理]] <-|-> [[下一篇：Java8中的函数式编程api|Java8中的函数式编程api]]
 <pre>Lambda本身是个高等数学中的东西，甚至能<a href="http://my.oschina.net/digerl/blog/214279" traget="_blank">扯到哲学上</a>。
 这一篇<a href="http://www.cnblogs.com/fox23/archive/2009/10/22/intro-to-Lambda-calculus-and-currying.html" traget="_blank">《lambda与currying》</a>是比较简明的讲解。
 当然我知道还是有许多人不能较好的理解，
@@ -76,3 +76,4 @@
 不但是错，而且意思完全反了，应该叫“断尾递归”，
 老外那帮搞计算机的祖师们基本都是偏科厉害，语文不好好学。
 </pre>
+[[上一篇：将对象组装到Method中的实现原理|将对象组装到Method中的实现原理]] <-|-> [[下一篇：Java8中的函数式编程api|Java8中的函数式编程api]]
