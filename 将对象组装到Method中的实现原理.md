@@ -1,3 +1,4 @@
+[[上一篇：简介（包括用法）|简介（包括用法）]]
 <pre>在通常面相对象的语言中，“方法”一词暗指“成员方法”，
 成员一词是相对主体而言的，是依赖于主体而存在的。静态方法也如此，其主体是类对象。
 某个对象的成员方法为了能够访问主体对象的其它成员，
@@ -21,8 +22,7 @@ Java原生的Method，即方法函数的包装类，invoke()时不传入主体�
 所以可以认为没有代码侵入性。
 当然，你们看名字也该猜到这个接口本来就是与Method有关系的。
 其实Method类执行时就是要通过一个MethodAccessor接口的实现来完成的。
-这里有一篇比较完整的讲解：[寂静沙滩：深入研究Method::invoke()方法](http://www.cnblogs.com/onlywujun/p/3519037.html)
-
+这里有一篇比较完整的讲解：<a href="http://www.cnblogs.com/onlywujun/p/3519037.html">寂静沙滩：深入研究Method::invoke()方法</a>
 当然这并不是结束，
 我发现如果要写个事件发送器，或者叫可侦听对象、
 那么API就要写成addXxxListener( MethodAccessor listener )，
